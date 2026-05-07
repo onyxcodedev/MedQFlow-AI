@@ -1,0 +1,11 @@
+# Secrets and local env
+backend/.env
+frontend/.env.local
+
+# Dependencies/build artifacts
+**/node_modules/
+frontend/dist/
+backend/uploads/
+
+# Local checkpoints and generated assets
+ui-checkpoints/
